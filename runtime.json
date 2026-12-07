@@ -2,7 +2,6 @@
  "alerts": [],
  "block_notified": "2026-12-07",
  "blocks": [
-  "2026-11-20T09:06:10Z",
   "2026-11-20T15:06:11Z",
   "2026-11-20T23:06:07Z",
   "2026-11-21T01:24:46Z",
@@ -51,20 +50,21 @@
   "2026-12-06T16:06:02Z",
   "2026-12-06T17:06:01Z",
   "2026-12-07T09:06:05Z",
-  "2026-12-07T12:06:00Z"
+  "2026-12-07T12:06:00Z",
+  "2026-12-07T16:06:18Z"
  ],
  "digest_sent": "2026-12-07",
  "health": {
-  "blocked": false,
-  "fail_streak": 0,
-  "first_fail": null,
-  "last_block": null,
-  "last_error": null,
-  "last_ok": "2026-12-07T15:07:44Z",
+  "blocked": true,
+  "fail_streak": 1,
+  "first_fail": "2026-12-07T16:06:18Z",
+  "last_block": "2026-12-07T16:06:18Z",
+  "last_error": "ORD-IAH 2026-12-11: HTTP 406 from Frontier",
+  "last_ok": "2026-12-07T16:06:13Z",
   "notified": null,
   "sample_saved": "2026-12-01T02:06:40Z"
  },
- "last_check": "2026-12-07T15:07:44Z",
+ "last_check": "2026-12-07T16:06:13Z",
  "next_alert_id": 2,
  "telegram_offset": 643982119
 }
