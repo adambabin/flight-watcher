@@ -1,10 +1,10 @@
 {
- "at": "2026-12-08T18:06:10Z",
+ "at": "2026-12-08T21:06:39Z",
  "route": "ORD-IAH",
- "date": "2026-12-08",
+ "date": "2026-12-15",
  "error": "HTTP 406 from Frontier",
  "status": 406,
  "layout": false,
- "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=ORD&d1=IAH&dd1=Dec+08%2C+2026&ADT=1&mon=true&promo=",
+ "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=ORD&d1=IAH&dd1=Dec+15%2C+2026&ADT=1&mon=true&promo=",
  "page_saved": false
 }

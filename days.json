@@ -810,10 +810,10 @@
   "window_open_prev": null
  },
  "2026-12-08|ORD-IAH": {
-  "checks": 210,
+  "checks": 211,
   "date": "2026-12-08",
   "first_check": "2026-12-01T07:06:43Z",
-  "last_check": "2026-12-08T20:05:55Z",
+  "last_check": "2026-12-08T21:05:54Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-01T07:06:43Z",
@@ -830,10 +830,10 @@
   "window_open_prev": null
  },
  "2026-12-09|ORD-IAH": {
-  "checks": 188,
+  "checks": 189,
   "date": "2026-12-09",
   "first_check": "2026-12-02T07:06:43Z",
-  "last_check": "2026-12-08T20:06:02Z",
+  "last_check": "2026-12-08T21:06:00Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-02T07:06:43Z",
@@ -850,10 +850,10 @@
   "window_open_prev": null
  },
  "2026-12-10|ORD-IAH": {
-  "checks": 129,
+  "checks": 130,
   "date": "2026-12-10",
   "first_check": "2026-12-03T07:06:43Z",
-  "last_check": "2026-12-08T20:06:09Z",
+  "last_check": "2026-12-08T21:06:08Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-03T07:06:43Z",
@@ -870,10 +870,10 @@
   "window_open_prev": null
  },
  "2026-12-11|ORD-IAH": {
-  "checks": 106,
+  "checks": 107,
   "date": "2026-12-11",
   "first_check": "2026-12-04T07:06:40Z",
-  "last_check": "2026-12-08T20:06:15Z",
+  "last_check": "2026-12-08T21:06:13Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-04T07:06:40Z",
@@ -890,10 +890,10 @@
   "window_open_prev": null
  },
  "2026-12-12|ORD-IAH": {
-  "checks": 86,
+  "checks": 87,
   "date": "2026-12-12",
   "first_check": "2026-12-05T07:06:39Z",
-  "last_check": "2026-12-08T20:06:21Z",
+  "last_check": "2026-12-08T21:06:19Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-05T07:06:39Z",
@@ -910,10 +910,10 @@
   "window_open_prev": null
  },
  "2026-12-13|ORD-IAH": {
-  "checks": 60,
+  "checks": 61,
   "date": "2026-12-13",
   "first_check": "2026-12-06T07:06:39Z",
-  "last_check": "2026-12-08T20:06:29Z",
+  "last_check": "2026-12-08T21:06:25Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-06T07:06:39Z",
@@ -930,10 +930,10 @@
   "window_open_prev": null
  },
  "2026-12-14|ORD-IAH": {
-  "checks": 36,
+  "checks": 37,
   "date": "2026-12-14",
   "first_check": "2026-12-07T07:06:36Z",
-  "last_check": "2026-12-08T20:06:36Z",
+  "last_check": "2026-12-08T21:06:32Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-07T07:06:36Z",
