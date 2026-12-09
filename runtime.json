@@ -53,18 +53,18 @@
   "2026-12-08T21:06:39Z",
   "2026-12-09T04:06:13Z"
  ],
- "digest_sent": "2026-12-08",
+ "digest_sent": "2026-12-09",
  "health": {
   "blocked": false,
   "fail_streak": 0,
   "first_fail": null,
   "last_block": null,
   "last_error": null,
-  "last_ok": "2026-12-09T11:10:13Z",
+  "last_ok": "2026-12-09T12:07:26Z",
   "notified": null,
   "sample_saved": "2026-12-08T02:07:05Z"
  },
- "last_check": "2026-12-09T11:10:13Z",
+ "last_check": "2026-12-09T12:07:26Z",
  "next_alert_id": 2,
  "telegram_offset": 643982119
 }
