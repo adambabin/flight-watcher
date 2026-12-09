@@ -2070,10 +2070,10 @@
   "dep": "2026-12-10T20:12:00",
   "first_seen": "2026-12-03T07:07:34Z",
   "flight": "F9 1882",
-  "last_check": "2026-12-09T03:42:03Z",
+  "last_check": "2026-12-09T06:32:48Z",
   "opened_at": "2026-12-03T07:07:34Z",
   "opened_prev": null,
-  "price": 88.98,
+  "price": 15.41,
   "reopens": 0,
   "route": "IAH-ORD",
   "seats": null,
@@ -2115,13 +2115,13 @@
   "dep": "2026-12-10T16:08:00",
   "first_seen": "2026-12-03T07:06:43Z",
   "flight": "F9 3135",
-  "last_check": "2026-12-09T03:41:11Z",
+  "last_check": "2026-12-09T06:32:43Z",
   "opened_at": "2026-12-03T07:06:43Z",
   "opened_prev": null,
-  "price": 88.98,
+  "price": 15.41,
   "reopens": 5,
   "route": "ORD-IAH",
-  "seats": null,
+  "seats": 3,
   "sold_out_at": null,
   "sold_out_prev": null,
   "standard": 149.98,
@@ -2201,6 +2201,11 @@
     "2026-12-09T00:03:30Z",
     "open",
     null
+   ],
+   [
+    "2026-12-09T06:32:43Z",
+    "open",
+    3
    ]
   ]
  },
