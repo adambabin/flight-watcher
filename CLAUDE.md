@@ -55,10 +55,11 @@ Without `TELEGRAM_BOT_TOKEN`/`TELEGRAM_CHAT_ID`, messages are printed to stdout 
 - All runs share concurrency group `flightwatch` (never parallel), so writes to the state branch never conflict.
 
 **Health** (`runner.py` `_check_ok`/`_check_failed`, `runtime.health`): every failed check counts toward `fail_streak`. That includes layout errors, HTTP 5xx/404, network errors, and an empty result for a future date when the same weekday had flights a week earlier. Any good check resets it.
-- Bot blocks count too, but at most one strike per `BLOCK_STRIKE_MINUTES` (45), using `health.last_block`. A burst of blocks in one night watch is one strike, so the alarm takes blocks across about 3 hourly runs.
+- Bot blocks count too, but at most one strike per `BLOCK_STRIKE_MINUTES` (45), using `health.last_block`. A burst of blocks in one night watch is one strike.
+- A streak made only of blocks needs `BLOCK_ALERT_AFTER` (5) strikes, about 5 hourly runs, before the alarm. Three hourly runs in a row were blocked on 2026-12-06 and 2026-12-10, and both cleared on their own within the hour. Any non-block failure in the streak (`health.hard_fails`) brings back the normal 3.
 - `health.blocked` marks a streak whose latest failure was a block, so the alarm suggests running from home instead of fixing the parser.
 - The first block each day still sends its own short note (`block_notified`).
-- At `HEALTH_ALERT_AFTER` (3) in a row, it sends a Telegram alert (at most once a day) and `__main__` exits 1, so the GitHub run goes red and GitHub emails the owner. Recovery sends one "working again" message.
+- At `HEALTH_ALERT_AFTER` (3) in a row (or 5 for blocks only), it sends a Telegram alert (at most once a day) and `__main__` exits 1, so the GitHub run goes red and GitHub emails the owner. Recovery sends one "working again" message.
 - The digest, `/status` and the dashboard banner (`dashboard.json` `health`) show it while it's failing.
 - Every failure writes `.state/debug/last_failure.html` plus `last_failure.json` (error, URL, time). A good page with nonstops is kept weekly as `debug/sample_ok.html`. Fixing a redesign means taking those from the `state` branch, dropping the new page into `tests/fixtures/`, and updating the parser until `test_frontier` passes.
 
@@ -182,7 +183,7 @@ Done and live on `main`:
 Next steps:
 1. Watch for Frontier bot blocks. The first one ever came at 7:06 PM CT on Oct 28, partway through a tick.
    - One block a day is fine.
-   - If the failure alarm fires for blocks (about 3 hourly runs in a row), GitHub's runners are probably blocked. Then set up the README's "Running from home".
+   - If the failure alarm fires for blocks (about 5 hourly runs in a row), GitHub's runners are probably blocked. Then set up the README's "Running from home".
 2. After a few days of 3-day-lookahead data, find when GoWild seats really open, using `flights.json` `opened_prev`/`opened_at` or the dashboard. Then move the night watch (`NIGHT_START`, `HOT_ZONES`, the `40 3,4` triggers) and the `/alert` default date (`next_release_date`) to that time. Early data:
    - Mon Oct 26 ORD→IAH was open by 11:18 PM Sat.
    - Both Tue Oct 27 flights were open by 9:54 PM Sun.
