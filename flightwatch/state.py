@@ -25,8 +25,11 @@ DEFAULT_SETTINGS = {
 }
 
 HEALTH_ALERT_AFTER = 3   # failed checks in a row before telling the user
+# A streak made only of bot blocks waits longer: GitHub's runners get turned away for an hour or
+# three now and then (three hourly runs in a row on 2026-12-06 and 2026-12-10) and it clears on its own.
+BLOCK_ALERT_AFTER = 5
 # Bot blocks count toward that streak at most once per this many minutes, so a run of blocks within one
-# night watch is one strike, and the alarm needs blocks across about three hourly runs.
+# night watch is one strike, and an all-block alarm needs blocks across about five hourly runs.
 BLOCK_STRIKE_MINUTES = 45
 
 DEFAULT_RUNTIME = {
@@ -39,7 +42,8 @@ DEFAULT_RUNTIME = {
     "next_alert_id": 1,
     # Failed checks in a row (layout change, outage, or bot blocks spread over hours).
     "health": {"fail_streak": 0, "first_fail": None, "last_error": None, "last_ok": None,
-               "notified": None, "sample_saved": None, "blocked": False, "last_block": None},
+               "notified": None, "sample_saved": None, "blocked": False, "last_block": None,
+               "hard_fails": 0},
 }
 
 

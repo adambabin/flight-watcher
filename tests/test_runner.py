@@ -220,16 +220,16 @@ def _blocked(origin, dest, dep, now):
 
 
 def test_blocked_run_after_run_raises_the_alarm_then_recovers(state):
-    clock = Clock(local(2026, 10, 28, 19, 5))
+    clock = Clock(local(2026, 10, 28, 15, 5))
     sent = []
-    for hour in range(3):
+    for hour in range(5):
         app, _, bot = make_app(state, clock, _blocked)
         app.tick()
         sent += bot.sent
-        assert app.health_alerted == (hour == 2)
+        assert app.health_alerted == (hour == 4)
         clock.t += timedelta(hours=1)
     h = state.runtime["health"]
-    assert h["fail_streak"] == 3 and h["blocked"]
+    assert h["fail_streak"] == 5 and h["blocked"]
     alarm = [m for m in sent if "Frontier checks are failing" in m]
     assert len(alarm) == 1 and "bot protection" in alarm[0] and "parser" not in alarm[0]
     assert sum(m.startswith("⚠️ Frontier's bot protection") for m in sent) == 1   # the once-a-day note
@@ -238,6 +238,30 @@ def test_blocked_run_after_run_raises_the_alarm_then_recovers(state):
     app.tick()
     assert sum("working again" in m for m in bot.sent) == 1
     assert h["fail_streak"] == 0 and not h["blocked"] and h["last_block"] is None
+
+
+def test_three_hours_of_blocks_that_clear_stay_quiet(state):
+    clock = Clock(local(2026, 10, 28, 7, 5))
+    for _ in range(3):
+        app, _, bot = make_app(state, clock, _blocked)
+        app.tick()
+        assert not app.health_alerted and not any("checks are failing" in m for m in bot.sent)
+        clock.t += timedelta(hours=1)
+    app, _, bot = make_app(state, clock, released_at_midnight)
+    app.tick()
+    assert not app.health_alerted and state.runtime["health"]["fail_streak"] == 0
+
+
+def test_a_real_failure_among_blocks_alarms_after_three(state):
+    clock = Clock(local(2026, 10, 28, 7, 5))
+    for _ in range(2):
+        app, _, _ = make_app(state, clock, _blocked)
+        app.tick()
+        assert not app.health_alerted
+        clock.t += timedelta(hours=1)
+    app, _, bot = make_app(state, clock, _redesigned)
+    app.tick()
+    assert app.health_alerted and any("parser" in m for m in bot.sent)
 
 
 def test_blocks_within_one_night_are_one_strike(state):

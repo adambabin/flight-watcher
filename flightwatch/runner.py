@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from . import commands, messages, rules, tracker
 from .airports import airport_tz
 from .frontier import FrontierError
-from .state import BLOCK_STRIKE_MINUTES, HEALTH_ALERT_AFTER, route_key
+from .state import BLOCK_ALERT_AFTER, BLOCK_STRIKE_MINUTES, HEALTH_ALERT_AFTER, route_key
 from .timeutil import iso, parse_clock, parse_iso
 
 NIGHT_START = (22, 30)          # local time from which a run counts as the night watch
@@ -182,7 +182,7 @@ class App:
         if h["notified"]:
             self.notify(messages.health_ok(h, self.local_now()))
         h.update(fail_streak=0, first_fail=None, last_error=None, notified=None, last_ok=iso(now),
-                 blocked=False, last_block=None)
+                 blocked=False, last_block=None, hard_fails=0)
         page = getattr(self.frontier, "last_page", None)
         due = not h["sample_saved"] or now - parse_iso(h["sample_saved"]) >= SAMPLE_EVERY
         if page and due and any(f["stops"] == 0 for f in result["flights"]):
@@ -193,16 +193,20 @@ class App:
 
     def _check_failed(self, route, dep, err):
         """A check failed (or a bot block counted as a strike). Keep what Frontier sent, and
-        after HEALTH_ALERT_AFTER in a row, tell the user (once a day) and fail the run."""
+        after HEALTH_ALERT_AFTER in a row, tell the user (once a day) and fail the run. A streak of
+        nothing but bot blocks needs BLOCK_ALERT_AFTER strikes, since those usually clear up by themselves."""
         h = self.state.runtime["health"]
         now = self._now()
         h["fail_streak"] += 1
         h["first_fail"] = h["first_fail"] or iso(now)
         h["last_error"] = f"{route_key(route)} {dep}: {err}"
         h["blocked"] = bool(err.blocked)
+        if not err.blocked:
+            h["hard_fails"] = h.get("hard_fails", 0) + 1
         self._save_failure(route, dep, err)
         today = self.local_now().date().isoformat()
-        if h["fail_streak"] >= HEALTH_ALERT_AFTER and h["notified"] != today:
+        need = HEALTH_ALERT_AFTER if h.get("hard_fails") else BLOCK_ALERT_AFTER
+        if h["fail_streak"] >= need and h["notified"] != today:
             h["notified"] = today
             self.health_alerted = True
             self.notify(messages.health_alert(h, self.local_now()))
