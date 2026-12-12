@@ -53,19 +53,19 @@
   "2026-12-12T04:49:09Z",
   "2026-12-12T11:06:05Z"
  ],
- "digest_sent": "2026-12-11",
+ "digest_sent": "2026-12-12",
  "health": {
-  "blocked": true,
-  "fail_streak": 1,
-  "first_fail": "2026-12-12T11:06:05Z",
+  "blocked": false,
+  "fail_streak": 0,
+  "first_fail": null,
   "hard_fails": 0,
-  "last_block": "2026-12-12T11:06:05Z",
-  "last_error": "ORD-IAH 2026-12-12: HTTP 406 from Frontier",
-  "last_ok": "2026-12-12T10:07:17Z",
+  "last_block": null,
+  "last_error": null,
+  "last_ok": "2026-12-12T12:07:21Z",
   "notified": null,
   "sample_saved": "2026-12-08T02:07:05Z"
  },
- "last_check": "2026-12-12T10:07:17Z",
+ "last_check": "2026-12-12T12:07:21Z",
  "next_alert_id": 2,
  "telegram_offset": 643982119
 }
