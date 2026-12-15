@@ -960,20 +960,20 @@
   "window_open_prev": null
  },
  "2026-12-16|IAH-ORD": {
-  "checks": 137,
+  "checks": 172,
   "date": "2026-12-16",
   "first_check": "2026-12-09T07:07:30Z",
-  "last_check": "2026-12-15T04:06:38Z",
+  "last_check": "2026-12-15T06:33:30Z",
   "route": "IAH-ORD",
   "window_closed_seen": false,
   "window_open_at": "2026-12-09T07:07:30Z",
   "window_open_prev": null
  },
  "2026-12-16|ORD-IAH": {
-  "checks": 138,
+  "checks": 173,
   "date": "2026-12-16",
   "first_check": "2026-12-09T07:06:37Z",
-  "last_check": "2026-12-15T04:06:08Z",
+  "last_check": "2026-12-15T06:33:23Z",
   "route": "ORD-IAH",
   "window_closed_seen": false,
   "window_open_at": "2026-12-09T07:06:37Z",
