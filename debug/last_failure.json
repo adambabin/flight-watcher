@@ -1,10 +1,10 @@
 {
- "at": "2026-12-16T16:06:12Z",
+ "at": "2026-12-16T17:54:32Z",
  "route": "ORD-IAH",
- "date": "2026-12-16",
- "error": "HTTP 406 from Frontier",
- "status": 406,
+ "date": "2026-12-17",
+ "error": "network error: Failed to perform, curl: (28) Operation timed out after 40106 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+ "status": null,
  "layout": false,
- "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=ORD&d1=IAH&dd1=Dec+16%2C+2026&ADT=1&mon=true&promo=",
+ "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=ORD&d1=IAH&dd1=Dec+17%2C+2026&ADT=1&mon=true&promo=",
  "page_saved": false
 }
