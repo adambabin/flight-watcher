@@ -1,10 +1,10 @@
 {
- "at": "2026-12-17T04:41:08Z",
- "route": "ORD-IAH",
- "date": "2026-12-18",
- "error": "HTTP 406 from Frontier",
- "status": 406,
- "layout": false,
- "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=ORD&d1=IAH&dd1=Dec+18%2C+2026&ADT=1&mon=true&promo=",
- "page_saved": false
+ "at": "2026-12-17T16:06:10Z",
+ "route": "IAH-ORD",
+ "date": "2026-12-17",
+ "error": "Frontier's page layout changed: no journeys list",
+ "status": null,
+ "layout": true,
+ "url": "https://booking.flyfrontier.com/Flight/InternalSelect?o1=IAH&d1=ORD&dd1=Dec+17%2C+2026&ADT=1&mon=true&promo=",
+ "page_saved": true
 }

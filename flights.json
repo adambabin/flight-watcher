@@ -2620,7 +2620,7 @@
   "dep": "2026-12-18T20:12:00",
   "first_seen": "2026-12-11T08:07:21Z",
   "flight": "F9 1882",
-  "last_check": "2026-12-17T15:06:21Z",
+  "last_check": "2026-12-17T16:06:33Z",
   "opened_at": "2026-12-17T03:41:24Z",
   "opened_prev": "2026-12-17T03:06:23Z",
   "price": 15.41,
@@ -2629,7 +2629,7 @@
   "seats": null,
   "sold_out_at": "2026-12-17T15:06:21Z",
   "sold_out_prev": "2026-12-17T14:06:17Z",
-  "standard": 145.98,
+  "standard": 160.98,
   "status": "closed",
   "timeline": [
    [
