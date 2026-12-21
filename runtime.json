@@ -1,8 +1,7 @@
 {
  "alerts": [],
- "block_notified": "2026-12-20",
+ "block_notified": "2026-12-21",
  "blocks": [
-  "2026-12-07T23:06:14Z",
   "2026-12-08T14:06:02Z",
   "2026-12-08T18:06:10Z",
   "2026-12-08T21:06:39Z",
@@ -51,16 +50,17 @@
   "2026-12-20T20:06:08Z",
   "2026-12-21T01:06:04Z",
   "2026-12-21T03:41:13Z",
-  "2026-12-21T05:06:09Z"
+  "2026-12-21T05:06:09Z",
+  "2026-12-21T18:51:41Z"
  ],
  "digest_sent": "2026-12-21",
  "health": {
-  "blocked": false,
-  "fail_streak": 0,
-  "first_fail": null,
+  "blocked": true,
+  "fail_streak": 1,
+  "first_fail": "2026-12-21T18:51:41Z",
   "hard_fails": 0,
-  "last_block": null,
-  "last_error": null,
+  "last_block": "2026-12-21T18:51:41Z",
+  "last_error": "ORD-IAH 2026-12-25: HTTP 406 from Frontier",
   "last_ok": "2026-12-21T18:06:08Z",
   "notified": null,
   "sample_saved": "2026-12-15T03:06:25Z"
