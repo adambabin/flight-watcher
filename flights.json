@@ -2710,17 +2710,17 @@
   "dep": "2026-12-25T20:12:00",
   "first_seen": "2026-12-18T06:06:12Z",
   "flight": "F9 1882",
-  "last_check": "2026-12-24T03:10:27Z",
+  "last_check": "2026-12-24T03:41:16Z",
   "opened_at": "2026-12-18T06:06:12Z",
   "opened_prev": null,
   "price": 88.98,
-  "reopens": 0,
+  "reopens": 1,
   "route": "IAH-ORD",
   "seats": null,
-  "sold_out_at": "2026-12-24T02:06:03Z",
-  "sold_out_prev": "2026-12-24T00:06:15Z",
+  "sold_out_at": null,
+  "sold_out_prev": null,
   "standard": 149.98,
-  "status": "closed",
+  "status": "open",
   "timeline": [
    [
     "2026-12-18T06:06:12Z",
@@ -2731,6 +2731,11 @@
     "2026-12-24T02:06:03Z",
     "closed",
     null
+   ],
+   [
+    "2026-12-24T03:41:16Z",
+    "open",
+    null
    ]
   ]
  },
@@ -2740,7 +2745,7 @@
   "dep": "2026-12-25T16:08:00",
   "first_seen": "2026-12-18T06:05:58Z",
   "flight": "F9 3135",
-  "last_check": "2026-12-24T03:10:21Z",
+  "last_check": "2026-12-24T03:41:11Z",
   "opened_at": "2026-12-19T14:05:53Z",
   "opened_prev": "2026-12-19T13:06:32Z",
   "price": 88.98,
