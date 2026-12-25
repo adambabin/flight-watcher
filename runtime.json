@@ -55,17 +55,17 @@
  ],
  "digest_sent": "2026-12-24",
  "health": {
-  "blocked": true,
-  "fail_streak": 1,
-  "first_fail": "2026-12-25T02:06:19Z",
+  "blocked": false,
+  "fail_streak": 0,
+  "first_fail": null,
   "hard_fails": 0,
-  "last_block": "2026-12-25T02:06:19Z",
-  "last_error": "ORD-IAH 2026-12-25: HTTP 406 from Frontier",
-  "last_ok": "2026-12-25T01:06:05Z",
+  "last_block": null,
+  "last_error": null,
+  "last_ok": "2026-12-25T03:06:08Z",
   "notified": null,
   "sample_saved": "2026-12-22T04:06:04Z"
  },
- "last_check": "2026-12-25T01:06:05Z",
+ "last_check": "2026-12-25T03:06:08Z",
  "next_alert_id": 2,
  "telegram_offset": 643982119
 }
