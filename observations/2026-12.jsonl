@@ -7052,3 +7052,5 @@
 {"date": "2026-12-25", "itineraries": 3, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T02:06:03Z"}
 {"date": "2026-12-25", "itineraries": 0, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-26T03:06:00Z"}
 {"date": "2026-12-25", "itineraries": 1, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T03:06:07Z"}
+{"date": "2026-12-25", "itineraries": 0, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-26T03:40:57Z"}
+{"date": "2026-12-25", "itineraries": 1, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T03:41:03Z"}
