@@ -7044,3 +7044,5 @@
 {"date": "2026-12-25", "itineraries": 6, "mode": "tick", "nonstop": [{"arr": "2026-12-25T23:06:00", "dep": "2026-12-25T20:12:00", "flight": "F9 1882", "gowild": false, "price": null, "seats": null, "standard": null}], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-25T23:06:03Z"}
 {"date": "2026-12-25", "itineraries": 1, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-25T23:52:54Z"}
 {"date": "2026-12-25", "itineraries": 4, "mode": "tick", "nonstop": [{"arr": "2026-12-25T23:06:00", "dep": "2026-12-25T20:12:00", "flight": "F9 1882", "gowild": false, "price": null, "seats": null, "standard": null}], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-25T23:53:01Z"}
+{"date": "2026-12-25", "itineraries": 1, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-26T00:05:54Z"}
+{"date": "2026-12-25", "itineraries": 4, "mode": "tick", "nonstop": [{"arr": "2026-12-25T23:06:00", "dep": "2026-12-25T20:12:00", "flight": "F9 1882", "gowild": false, "price": null, "seats": null, "standard": null}], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T00:06:01Z"}
