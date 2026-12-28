@@ -7062,3 +7062,5 @@
 {"date": "2026-12-25", "itineraries": 0, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T05:05:59Z"}
 {"date": "2026-12-25", "itineraries": 0, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-26T05:41:08Z"}
 {"date": "2026-12-25", "itineraries": 0, "mode": "tick", "nonstop": [], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-26T05:41:14Z"}
+{"date": "2027-01-04", "itineraries": 12, "mode": "tick", "nonstop": [{"arr": "2027-01-04T21:04:00", "dep": "2027-01-04T17:57:00", "flight": "F9 1851", "gowild": false, "price": null, "seats": null, "standard": 159.98}], "out_of_range": false, "route": "ORD-IAH", "ts": "2026-12-28T06:05:57Z"}
+{"date": "2027-01-04", "itineraries": 14, "mode": "tick", "nonstop": [{"arr": "2027-01-05T00:53:00", "dep": "2027-01-04T22:05:00", "flight": "F9 3136", "gowild": true, "price": 68.99, "seats": 2, "standard": 159.98}], "out_of_range": false, "route": "IAH-ORD", "ts": "2026-12-28T06:06:03Z"}
