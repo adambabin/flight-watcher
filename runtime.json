@@ -61,11 +61,11 @@
   "hard_fails": 0,
   "last_block": null,
   "last_error": null,
-  "last_ok": "2026-12-29T18:44:54Z",
+  "last_ok": "2026-12-29T19:06:15Z",
   "notified": null,
   "sample_saved": "2026-12-29T04:06:05Z"
  },
- "last_check": "2026-12-29T18:44:54Z",
+ "last_check": "2026-12-29T19:06:15Z",
  "next_alert_id": 2,
  "telegram_offset": 643982119
 }
